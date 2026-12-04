@@ -25,8 +25,11 @@ All runs: x86-64 output matched the C output exactly (difference = 0) in all 30 
 ### Short analysis
 
 Debug: x86-64 was about 3.5–3.7x faster than C. Unoptimized C reads and writes sum and i in memory every loop, while the assembly keeps them in registers (XMM0, RAX).
+
 Release: C sped up about 3.6x and ran at almost the same speed as x86-64, because the compiler optimized the C loop into nearly the same instructions. The x86-64 time barely changed, since Debug/Release only affects how the C code is compiled.
+
 Vector size: time grew roughly in proportion to n (2²⁹ is 512x more elements than 2²⁰ and took about 500x longer).
+
 Correctness: both kernels add the products in the same order, so the results were exactly equal (difference = 0).
 
 ## (ii) Program output with correctness check (C)
