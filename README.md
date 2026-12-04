@@ -35,11 +35,11 @@ The `C kernel` lines show the C result (the answer key).
 
 Debug:
 
-![Debug output](screenshots/debug_output.png)
+![Debug output](screenshots/DEBUG_output.png)
 
 Release:
 
-![Release output](screenshots/release_output.png)
+![Release output](screenshots/RELEASE_output.png)
 
 ## (iii) Program output with correctness check (x86-64)
 
