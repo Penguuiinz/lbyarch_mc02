@@ -1,4 +1,4 @@
-# Dot Product Kernel: C vs x86-64 (Scalar SIMD)
+# Dot Product Kernel: C vs x86-64
  Roman Jedrich E. Jarilla - S30G
 
 Computes `sdot = A[0]*B[0] + A[1]*B[1] + ... + A[n-1]*B[n-1]` for double-precision vectors A and B, using:
